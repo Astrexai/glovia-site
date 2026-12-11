@@ -115,8 +115,8 @@
       ev.preventDefault();
       var input = form.querySelector('input[type=email]');
       if (!input.checkValidity()) { input.reportValidity(); return; }
-      var body = 'Hi Glovia team,\n\nPlease let me know when Glovia is available.\n\nMy email: ' + input.value.trim() + '\n';
-      window.location.href = 'mailto:info@astrextech.com?subject=' + encodeURIComponent('Notify me when Glovia launches') + '&body=' + encodeURIComponent(body);
+      var body = 'Hi Glovia team,\n\nPlease let me know when Glovia is available on the App Store for iPhone.\n\nMy email: ' + input.value.trim() + '\n';
+      window.location.href = 'mailto:info@astrextech.com?subject=' + encodeURIComponent('Notify me when Glovia is on the App Store') + '&body=' + encodeURIComponent(body);
     });
   }
 

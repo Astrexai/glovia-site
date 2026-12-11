@@ -322,6 +322,8 @@ button { font: inherit; color: inherit; }
   transition: transform var(--dur-hover) var(--ease-soft), box-shadow var(--dur-hover) var(--ease-soft);
 }
 .badge img { height: 46px; width: auto; }
+.badge--soon { opacity: .55; }
+.badge--soon:hover { opacity: .8; }
 .badge:hover { transform: scale(1.02); box-shadow: var(--shadow-2); }
 
 .hero__visual { position: relative; display: grid; place-items: center; width: 100%; }
